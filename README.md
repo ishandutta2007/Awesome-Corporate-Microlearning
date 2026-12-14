@@ -1,6 +1,6 @@
 # Awesome-Corporate-Microlearning
 
-# Top Corporate Microlearning Ecosystem
+## Top Corporate Microlearning Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Bite-Sized Lessons, Spaced Repetition & Self-Hosted Learning Platforms*  
