@@ -1,26 +1,44 @@
-# Awesome-Corporate-Microlearning
+![Awesome Corporate Microlearning](assets/banner.svg)
 
-## Top Corporate Microlearning Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&looo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Microlearning/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Corporate-Microlearning?style=flat-square" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Microlearning/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Bite-Sized Lessons, Spaced Repetition & Self-Hosted Learning Platforms*  
-**Last updated: March 2026**
+# 🚀 Awesome Corporate Microlearning
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Corporate Microlearning**. These tools help organizations deliver short, focused training bursts that fit into the flow of work—covering everything from mobile-first micro-lesson apps and AI-generated content platforms to open-source spaced repetition systems that drive long-term retention.
+**Curated List of Top Corporate Microlearning SaaS Platforms, Spaced Repetition Systems (SRS) & Open-Source Self-Hosted Learning Tools**  
+*Focused on Bite-Sized Employee Training, Frontline Enablement, Adaptive Reinforcement & Data-Sovereign L&D Infrastructure*  
+**Last updated: December 2026**
 
-**Examples** include EdApp, Axonify, Qstream, 7taps, OttoLearn, and LearnHouse (the category leaders).
+This repository tracks notable **corporate microlearning SaaS platforms** and **open-source learning & spaced repetition projects** for Learning & Development (L&D) teams. These tools help organizations deliver short, focused training bursts that fit into the flow of work—covering mobile-first micro-lesson apps, AI-generated courseware, frontline workforce enablement, and open-source spaced repetition systems (FSRS / SM-2) that drive long-term knowledge retention.
 
-**Open-source emphasis**: This section highlights every major active project for self-hosted microlearning, open-source spaced repetition, and community-driven training platforms—ideal for L&D teams seeking data sovereignty, avoiding per-learner SaaS fees, and maintaining full control over content and learner data. The open-source landscape is genuinely functional but fragmented: **LearnHouse** provides a full open-source learning platform with AI and code execution , **open-cognition** delivers AI-powered spaced repetition with local-first data , and **GoCard** offers a Git-friendly terminal-based SRS .
+**Popular SaaS examples** include EdApp (SafetyCulture Training), Axonify, TalentCards, Qstream, 7taps, and OttoLearn.  
+**Open-source emphasis**: Ideal for L&D teams seeking data sovereignty, avoiding per-learner SaaS fees, and maintaining full control over training content and learner analytics—featuring **Anki**, **FSRS4Anki**, **LearnHouse**, **awesome-fsrs**, and **flash**.
 
-Contributions welcome! Open an PR to add/update entries. Keep descriptions factual and link to official sites.
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-products)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [☕ Support](#-support)
 
-## SaaS/Hosted Platforms
+---
+
+## 📊 Sector Overview & Market Dynamics
+
+The global **corporate microlearning market** is estimated at **$3.0B–$3.5B in 2026** (growing at ~11.8%–13.5% CAGR), driven by mobile-first frontline training, AI-assisted authoring, and spaced repetition reinforcement. The sector is **highly fragmented** rather than winner-take-all—populated by specialized microlearning vendors (Axonify, EdApp, Qstream, 7taps) alongside broader enterprise LMS/HCM suites (Docebo, Cornerstone, TalentLMS/Epignosis), with no single vendor dominating across all industries.
+
+---
+
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -31,42 +49,69 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 | **[7taps](https://www.7taps.com/)** | Card-based microlearning creation tool for building mobile-first micro-courses with text, images, and quizzes in minutes. | **$4,995/year** (Starter plan, 1 creator seat) | **Free forever:** **1 active shared course** at a time (link/QR sharing, basic analytics & AI drafts) | **~$10M–$25M est. annual revenue** |
 | **[OttoLearn](https://www.ottolearn.com/)** | Adaptive microlearning with mastery-based spaced repetition algorithms that adjust difficulty and delivery timing. | **$100/month** billed annually (Team plan, up to 50 active users & 25 modules) | **No free forever tier;** personalized **free trial / pilot** upon request | **~$10M–$11M est. annual revenue** (parent Neovation) |
 
-## Open-Source GitHub Projects
+---
 
-- **[LearnHouse](https://github.com/learnhouse/learnhouse)**  
-  **The most complete open-source learning platform with AI and code execution.** **AGPL-3.0** (Enterprise features under separate license). **Full course management** with block-based Notion-like editor, assignments, discussions, podcasts, analytics, and auto-generated certificates . **Advanced capabilities**: **Playgrounds** for AI-generated interactive elements, simulations & diagrams; **real code execution with auto-grading in 30+ languages**; **real-time collaborative whiteboards**; and **context-aware AI** for learning and teaching . **Self-host via CLI**: `npx learnhouse@latest setup` handles domain, database, admin account, and starts the instance . **Enterprise features**: payments with no fees, SSO, and multi-org support . **Best for organizations wanting a modern, feature-rich open-source platform** that can handle both microlearning and full course delivery.
+## 🛠️ Open-Source GitHub Projects
 
-- **[open-cognition](https://pypi.org/project/open-cognition/)**  
-  **The most complete open-source spaced repetition system with AI-assisted learning.** **MIT licensed**, Python 3.13+ . **AI-powered study sessions** via MCP (Claude acts as Socratic sparring partner); flashcards, summaries, and artifacts saved automatically . **Knowledge graph organization** with topics and subtopics you control. **SM-2 spaced repetition algorithm**—the same foundation as Anki . **Feynman technique sessions** to identify and close knowledge gaps . **Web UI** with dashboard, topics, review sessions, artifacts (markdown + mermaid), resources, doubts, and struggling-card analytics . **18 MCP tools** for topics, flashcards, resources, artifacts, doubts, and sessions . **Local-first**: embedded database, no database server required—data stays on your machine . **Best for individual learners and small teams** wanting AI-assisted microlearning with proven retention science.
+*Sorted by GitHub stars (descending).*
 
-- **[GoCard](https://pkg.go.dev/github.com/uselessparsni/GoCard)**  
-  **The most Git-friendly open-source spaced repetition system.** **MIT licensed**, Go . **File-based storage**: all flashcards are plain Markdown files in directories—Git-friendly for version control, collaboration, and backup . **Terminal UI** with clean, distraction-free TUI, rich Markdown rendering with syntax highlighting, and interactive statistics . **Enhanced SM-2 algorithm** with five-point rating scale and adaptive intervals . **Cross-platform** on Linux, macOS, and Windows . **Best for developers and technical users** who prefer working with text files and version control over a web UI.
+- **[Anki](https://github.com/ankitects/anki)** [![GitHub stars](https://img.shields.io/github/stars/ankitects/anki?style=social&color=white)](https://github.com/ankitects/anki/stargazers)  
+  **The gold-standard open-source spaced repetition flashcard program.** **AGPL-3.0**. Supports multimedia cards, native FSRS scheduling, cross-platform desktop/mobile sync, and a massive ecosystem of community add-ons—widely used for technical onboarding, medical/compliance memorization, and language training.
 
-- **[flash](https://pkg.go.dev/github.com/paulchambaz/flash)**  
-  **The most flexible open-source spaced repetition with typed answers.** **GPL-3.0 licensed**, Go . **Spaced repetition with typed answers** rather than self-graded flashcards—graded by keywords and an **Ollama model** for semantic evaluation . **Multiple interfaces**: CLI and TUI, an API server with web UI, an Android app, and a Go library under all of them . **Decks in plain text**, schedule in SQLite . **Best for teams wanting typed-answer assessment** with LLM grading and multi-platform access.
+- **[FSRS4Anki](https://github.com/open-spaced-repetition/fsrs4anki)** [![GitHub stars](https://img.shields.io/github/stars/open-spaced-repetition/fsrs4anki?style=social&color=white)](https://github.com/open-spaced-repetition/fsrs4anki/stargazers)  
+  **Modern machine-learning-backed Free Spaced Repetition Scheduler (FSRS).** **MIT licensed**. Replaces legacy SM-2 scheduling with a memory model trained on millions of review logs, significantly reducing review workload while maintaining target retention rates.
 
-### Additional Strong Open-Source Options
+- **[LearnHouse](https://github.com/learnhouse/learnhouse)** [![GitHub stars](https://img.shields.io/github/stars/learnhouse/learnhouse?style=social&color=white)](https://github.com/learnhouse/learnhouse/stargazers)  
+  **The most complete open-source learning platform with AI and code execution.** **AGPL-3.0** (Enterprise features under separate license). Features a block-based Notion-like editor, assignments, discussions, podcasts, analytics, auto-generated certificates, **Playgrounds** for AI-generated interactive elements, **real code execution with auto-grading in 30+ languages**, and **real-time collaborative whiteboards**. Self-host via `npx learnhouse@latest setup`.
 
-- **MindForge** (MIT) — **AI-powered microlearning with TikTok-style swipeable lessons** on tech, finance, and world events. Multi-source synthesis from 16+ APIs, AI-generated quizzes and spaced repetition flashcards, video lessons, and gamification . **Best for consumer-facing microlearning** rather than corporate training—but demonstrates the swipeable lesson pattern.
-- **micromaterials-list** — **Curated list of focused, free microlearning materials with automated feedback** across software development, networking, and other technical topics . **Best as a reference for microlearning content design** rather than a platform.
-- **formulosity** — **Self-hosted surveys-as-code platform** (YAML-based) that can be used for microlearning quizzes and assessments . **Best for teams wanting declarative, version-controlled quiz delivery** rather than a full LMS.
+- **[awesome-fsrs](https://github.com/open-spaced-repetition/awesome-fsrs)** [![GitHub stars](https://img.shields.io/github/stars/open-spaced-repetition/awesome-fsrs?style=social&color=white)](https://github.com/open-spaced-repetition/awesome-fsrs/stargazers)  
+  **Curated list of FSRS implementations, libraries, and research.** **MIT licensed**. Indexes production-ready FSRS packages across Python, TypeScript, Rust, Go, Swift, and Java for teams building custom corporate microlearning or SRS engines.
 
-**Frameworks for building custom systems**: Choose **LearnHouse** for a full open-source learning platform with AI and code execution , **open-cognition** for AI-assisted spaced repetition with local data , or **GoCard** for Git-friendly terminal-based SRS . For typed-answer assessment with LLM grading, **flash** provides a multi-platform option.
+- **[flash](https://github.com/paulchambaz/flash)** [![GitHub stars](https://img.shields.io/github/stars/paulchambaz/flash?style=social&color=white)](https://github.com/paulchambaz/flash/stargazers)  
+  **Flexible open-source spaced repetition with typed answers and LLM grading.** **GPL-3.0 licensed**, Go. Evaluates typed-answer recall using keywords and an **Ollama model** for semantic grading, with CLI/TUI, web API/UI, Android app, and SQLite scheduling.
 
-## How to Contribute
+### 🧩 Additional Open-Source Options
+
+- **[open-cognition](https://pypi.org/project/open-cognition/)** (MIT, Python 3.13+) — **AI-powered spaced repetition with local-first data.** Uses SM-2, Feynman technique sessions, knowledge graphs, and 18 MCP tools for AI-assisted study.
+- **[GoCard](https://pkg.go.dev/github.com/uselessparsni/GoCard)** (MIT, Go) — **Git-friendly terminal-based SRS.** Stores flashcards as plain Markdown files with an enhanced SM-2 algorithm and distraction-free TUI.
+- **MindForge** (MIT) — **AI-powered microlearning with TikTok-style swipeable lessons** synthesized from 16+ APIs with AI-generated quizzes and flashcards.
+- **micromaterials-list** — **Curated list of focused, free microlearning materials with automated feedback** across software development and networking.
+- **formulosity** — **Self-hosted surveys-as-code platform** (YAML-based) suitable for declarative, version-controlled microlearning quizzes and assessments.
+
+---
+
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
+4. Submit a PR with a short explanation.
 
-Star the repo if you find it useful!
+⭐ Star the repo if you find it useful!
 
-## Disclaimer
+---
+
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Microlearning platforms handle employee training records and potentially sensitive compliance data; enforce access controls and data retention policies, especially for regulated training (compliance, safety, healthcare).
-- **Open-source microlearning is genuinely functional but fragmented across use cases.** **LearnHouse is the most complete platform** for organizations wanting a full LMS with microlearning capabilities, AI, and code execution . **open-cognition is purpose-built for spaced repetition** with SM-2 and AI-assisted study—ideal for individual retention but not a corporate LMS . **GoCard is for developers** who want Git-friendly plain-text flashcards . **flash adds typed-answer grading** via Ollama . **Commercial platforms (EdApp, Axonify, Qstream) offer managed mobile delivery and reinforcement at scale** but charge per learner. **Validate whether you need a full LMS (LearnHouse), spaced repetition (open-cognition, GoCard), or managed mobile delivery (EdApp, Axonify)** before committing.
+- Pricing and company size estimates are compiled from public vendor pages and third-party market intelligence; always verify current enterprise quotes directly with vendors.
+
+---
+
+## 📈 Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Corporate-Microlearning&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Corporate-Microlearning&type=date&legend=top-left)
+
+---
+
+## ☕ Support
+
+Thank you for visiting **Awesome Corporate Microlearning**! 🙏 If this curated list helped you evaluate microlearning platforms or discover open-source training tools, please consider:
+
+- ⭐ **Starring** this repository to help others find it
+- 🍴 **Forking** and contributing new tools or pricing updates
+- 📢 **Sharing** it with your L&D, HR, or engineering teams
+- ☕ **[Buy me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutta2007)** to support ongoing curation and maintenance
 
 ---
 
