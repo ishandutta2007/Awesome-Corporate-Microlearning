@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&looo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Microlearning/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Corporate-Microlearning?style=flat-square" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Corporate-Microlearning/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Corporate-Microlearning?style=flat-square" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Corporate-Microlearning/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -53,21 +53,21 @@ The global **corporate microlearning market** is estimated at **$3.0B–$3.5B in
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
-- **[Anki](https://github.com/ankitects/anki)** [![GitHub stars](https://img.shields.io/github/stars/ankitects/anki?style=social&color=white)](https://github.com/ankitects/anki/stargazers)  
+- **[Anki](https://github.com/ankitects/anki)** [![GitHub_Stars](https://img.shields.io/github/stars/ankitects/anki?style=social&color=white)](https://github.com/ankitects/anki/stargazers)  
   **The gold-standard open-source spaced repetition flashcard program.** **AGPL-3.0**. Supports multimedia cards, native FSRS scheduling, cross-platform desktop/mobile sync, and a massive ecosystem of community add-ons—widely used for technical onboarding, medical/compliance memorization, and language training.
 
-- **[FSRS4Anki](https://github.com/open-spaced-repetition/fsrs4anki)** [![GitHub stars](https://img.shields.io/github/stars/open-spaced-repetition/fsrs4anki?style=social&color=white)](https://github.com/open-spaced-repetition/fsrs4anki/stargazers)  
+- **[FSRS4Anki](https://github.com/open-spaced-repetition/fsrs4anki)** [![GitHub_Stars](https://img.shields.io/github/stars/open-spaced-repetition/fsrs4anki?style=social&color=white)](https://github.com/open-spaced-repetition/fsrs4anki/stargazers)  
   **Modern machine-learning-backed Free Spaced Repetition Scheduler (FSRS).** **MIT licensed**. Replaces legacy SM-2 scheduling with a memory model trained on millions of review logs, significantly reducing review workload while maintaining target retention rates.
 
-- **[LearnHouse](https://github.com/learnhouse/learnhouse)** [![GitHub stars](https://img.shields.io/github/stars/learnhouse/learnhouse?style=social&color=white)](https://github.com/learnhouse/learnhouse/stargazers)  
+- **[LearnHouse](https://github.com/learnhouse/learnhouse)** [![GitHub_Stars](https://img.shields.io/github/stars/learnhouse/learnhouse?style=social&color=white)](https://github.com/learnhouse/learnhouse/stargazers)  
   **The most complete open-source learning platform with AI and code execution.** **AGPL-3.0** (Enterprise features under separate license). Features a block-based Notion-like editor, assignments, discussions, podcasts, analytics, auto-generated certificates, **Playgrounds** for AI-generated interactive elements, **real code execution with auto-grading in 30+ languages**, and **real-time collaborative whiteboards**. Self-host via `npx learnhouse@latest setup`.
 
-- **[awesome-fsrs](https://github.com/open-spaced-repetition/awesome-fsrs)** [![GitHub stars](https://img.shields.io/github/stars/open-spaced-repetition/awesome-fsrs?style=social&color=white)](https://github.com/open-spaced-repetition/awesome-fsrs/stargazers)  
+- **[awesome-fsrs](https://github.com/open-spaced-repetition/awesome-fsrs)** [![GitHub_Stars](https://img.shields.io/github/stars/open-spaced-repetition/awesome-fsrs?style=social&color=white)](https://github.com/open-spaced-repetition/awesome-fsrs/stargazers)  
   **Curated list of FSRS implementations, libraries, and research.** **MIT licensed**. Indexes production-ready FSRS packages across Python, TypeScript, Rust, Go, Swift, and Java for teams building custom corporate microlearning or SRS engines.
 
-- **[flash](https://github.com/paulchambaz/flash)** [![GitHub stars](https://img.shields.io/github/stars/paulchambaz/flash?style=social&color=white)](https://github.com/paulchambaz/flash/stargazers)  
+- **[flash](https://github.com/paulchambaz/flash)** [![GitHub_Stars](https://img.shields.io/github/stars/paulchambaz/flash?style=social&color=white)](https://github.com/paulchambaz/flash/stargazers)  
   **Flexible open-source spaced repetition with typed answers and LLM grading.** **GPL-3.0 licensed**, Go. Evaluates typed-answer recall using keywords and an **Ollama model** for semantic grading, with CLI/TUI, web API/UI, Android app, and SQLite scheduling.
 
 ### 🧩 Additional Open-Source Options
