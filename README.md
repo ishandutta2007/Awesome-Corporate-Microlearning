@@ -22,23 +22,14 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[EdApp](https://www.edapp.com/)**  
-  **Mobile-first microlearning with a free tier.** **Free: up to 10 users** with unlimited lessons, quizzes, and the drag-and-drop creator . Paid plans scale by user count. Positioned for SMBs and teams wanting rapid mobile lesson deployment without upfront cost.
-
-- **[Axonify](https://axonify.com/)**  
-  **Microlearning built on brain science and reinforcement.** Combines daily 3–5 minute training bursts with gamification, spaced repetition, and frontline worker focus. Positioned for retail, logistics, and deskless workforces needing knowledge retention at scale.
-
-- **[Qstream](https://qstream.com/)**  
-  **Spaced repetition and microlearning for knowledge reinforcement.** Delivers short scenario-based questions via email or mobile at optimized intervals to combat the forgetting curve. Positioned for sales enablement and compliance training where retention is the primary goal.
-
-- **[7taps](https://www.7taps.com/)**  
-  **Card-based microlearning creation tool.** Build mobile-first micro-courses with text, images, and quizzes in minutes. Positioned for L&D teams wanting to create quick, polished microlearning without a full LMS.
-
-- **[OttoLearn](https://www.ottolearn.com/)**  
-  **Adaptive microlearning with spaced repetition.** Uses mastery-based algorithms to adapt question difficulty and delivery timing. Positioned for organizations wanting personalized reinforcement without manual scheduling.
-
-- **[TalentCards](https://www.talentcards.com/)**  
-  **Mobile microlearning for frontline teams.** Delivers short training cards to mobile devices with tracking and gamification. Positioned for deskless workers needing on-the-go training access.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[EdApp](https://www.edapp.com/)** (SafetyCulture Training) | Mobile-first microlearning with drag-and-drop creator, positioned for SMBs and rapid mobile lesson deployment. | **$24/user/month** (billed annually; $29/user/month monthly) | **Free forever:** up to **10 users** with unlimited lessons and quizzes | **~$1.7B–$1.8B valuation** (~$197M annual revenue, parent SafetyCulture) |
+| **[Axonify](https://axonify.com/)** | Microlearning built on brain science, daily 3–5 min bursts, gamification, and spaced repetition for frontline workforces. | **Est. ~$10/user/month** (Core/Pro/Premium custom quote) | **No free tier or free trial** (live demo by sales request only) | **~$350M valuation** (~$26.5M–$50M est. annual revenue) |
+| **[TalentCards](https://www.talentcards.com/)** | Mobile microlearning for frontline teams delivering short training cards with tracking and gamification. | **$50/month** (Standard plan, up to 50 users) | **Free forever:** up to **5 users** (no credit card required) | **>$60M ARR** (parent Epignosis) |
+| **[Qstream](https://qstream.com/)** | Spaced repetition and scenario-based microlearning via email or mobile for sales enablement and compliance. | **Est. $10–$100+/user/year** (enterprise quote-based) | **No free forever tier;** custom **free trial** via sales request (duration & seat limits negotiated) | **~$17M–$23M est. annual revenue** (~$62M Series B valuation) |
+| **[7taps](https://www.7taps.com/)** | Card-based microlearning creation tool for building mobile-first micro-courses with text, images, and quizzes in minutes. | **$4,995/year** (Starter plan, 1 creator seat) | **Free forever:** **1 active shared course** at a time (link/QR sharing, basic analytics & AI drafts) | **~$10M–$25M est. annual revenue** |
+| **[OttoLearn](https://www.ottolearn.com/)** | Adaptive microlearning with mastery-based spaced repetition algorithms that adjust difficulty and delivery timing. | **$100/month** billed annually (Team plan, up to 50 active users & 25 modules) | **No free forever tier;** personalized **free trial / pilot** upon request | **~$10M–$11M est. annual revenue** (parent Neovation) |
 
 ## Open-Source GitHub Projects
 
